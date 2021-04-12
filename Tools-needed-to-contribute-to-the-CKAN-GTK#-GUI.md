@@ -1,0 +1,1 @@
+- Monodevelop (not sure if Visual Studio works haven't tried) (If it does let us know on the CKAN discord)

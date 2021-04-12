@@ -1,1 +1,1 @@
-test
+Welcome!!! I see you want to help contribute to the Graphical User Interface (GUI) or more likely you found and error and would like to fix it, dont worry I'm here to tell you how to navigate the code and find that issue or add onto the GUI. 
